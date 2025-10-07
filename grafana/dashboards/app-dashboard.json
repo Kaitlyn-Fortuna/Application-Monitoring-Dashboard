@@ -1,0 +1,30 @@
+{
+  "dashboard": {
+    "id": null,
+    "title": "Application Metrics",
+    "panels": [
+      {
+        "type": "graph",
+        "title": "Request Count",
+        "targets": [
+          {
+            "expr": "request_count",
+            "legendFormat": "Requests",
+            "refId": "A"
+          }
+        ]
+      },
+      {
+        "type": "graph",
+        "title": "Request Latency",
+        "targets": [
+          {
+            "expr": "request_latency_seconds",
+            "legendFormat": "Latency",
+            "refId": "B"
+          }
+        ]
+      }
+    ]
+  }
+}
